@@ -38,8 +38,9 @@ Step 11: Predict for a New Student
 ## Program:
 ```
 Program to implement the the Logistic Regression Model to Predict the Placement Status of Student.
-Developed by: RAJANAYAGAM K
-RegisterNumber:  212224060202
+Developed by: PORCHEZHIAN E
+RegisterNumber:  212224040235
+
 
 # 1. Import Required Libraries
 import pandas as pd
